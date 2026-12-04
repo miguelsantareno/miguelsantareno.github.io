@@ -1,356 +1,239 @@
-
-
-
 <!DOCTYPE html>
 <html lang="en">
-<title>Miguel Santareno</title>
+<head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Lato">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Montserrat">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
-<style>
-body,h1,h2,h3,h4,h5,h6 {font-family: "Lato", sans-serif}
-.w3-bar,h1,button {font-family: "Montserrat", sans-serif}
-.fa-user-secret  {font-size:200px}
-</style>
+<title>Resources — Miguel Santareno</title>
+<meta name="description" content="Bug bounty disclosures, exploits, CVEs, OSINT write-ups, presentations, open-source projects and press mentions.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="./style.css">
+</head>
 <body>
-
-<div class="w3-top w3-center">
-  <div class="w3-bar w3-light-grey w3-card  w3-large">
-    <a class="w3-bar-item w3-button w3-hide-medium w3-hide-large w3-right w3-padding-large w3-hover-white w3-large w3-red" href="javascript:void(0);" onclick="myFunction()" title="Toggle Navigation Menu"><i class="fa fa-bars"></i></a>
-   <a href="./index.html" class="w3-bar-item w3-button w3-hide-small w3-padding-large w3-hover-white">Home</a>
-    <a href="./acknowledgements.html" class="w3-bar-item w3-button w3-hide-small w3-padding-large w3-hover-white">Acknowledgements</a>
-    <a href="./livehackingevents.html" class="w3-bar-item w3-button w3-hide-small w3-padding-large w3-hover-white">Hacking Events</a>
-    <a href="./publicprofiles.html" class="w3-bar-item w3-button w3-hide-small w3-padding-large w3-hover-white">Public Profiles</a>
-    <a href="./background.html" class="w3-bar-item w3-button w3-hide-small w3-padding-large w3-hover-white">Background education</a>
-    <a href="./resources.html" class="w3-bar-item w3-button w3-hide-small w3-padding-large w3-hover-white">Resources</a>
-    <a href="./talks.html" class="w3-bar-item w3-button w3-hide-small w3-padding-large w3-hover-white">Talks</a>
-    <a href="./trainings.html" class="w3-bar-item w3-button w3-hide-small w3-padding-large w3-hover-white">Trainings</a>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="./index.html"><span class="mark" aria-hidden="true">MS</span>Miguel Santareno</a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>Menu</button>
+    <nav id="nav" class="nav" aria-label="Main">
+    <a href="./acknowledgements.html">Acknowledgements</a>
+    <a href="./livehackingevents.html">Hacking events</a>
+    <a href="./talks.html">Talks</a>
+    <a href="./trainings.html">Trainings</a>
+    <a href="./resources.html" aria-current="page">Resources</a>
+    <a href="./background.html">Education</a>
+    <a href="./publicprofiles.html">Profiles</a>
+    </nav>
   </div>
-
-  <!-- Navbar on small screens -->
-  <div id="navDemo" class="w3-bar-block w3-white w3-hide w3-hide-large w3-hide-medium w3-large">
-    <a href="./index.html" class="w3-bar-item w3-button w3-padding-large">Home</a>
-    <a href="./acknowledgements.html" class="w3-bar-item w3-button w3-padding-large">Acknowledgements</a>
-    <a href="./livehackingevents.html" class="w3-bar-item w3-button w3-padding-large">Hacking Events</a>
-    <a href="./publicprofiles.html" class="w3-bar-item w3-button w3-padding-large">Public Profiles</a>
-    <a href="./background.html" class="w3-bar-item w3-button w3-padding-large">Background education</a>
-    <a href="./resources.html" class="w3-bar-item w3-button w3-padding-large">Resources</a>
-    <a href="./talks.html" class="w3-bar-item w3-button w3-padding-large">Talks</a>
-    <a href="./trainings.html" class="w3-bar-item w3-button w3-hide-small w3-padding-large w3-hover-white">Trainings</a>
-  </div>
-</div>
-<!-- Header -->
-<header class="w3-container w3-light-blue w3-center" style="padding:128px 16px">
-  <h1 class="w3-margin w3-jumbo">Miguel Santareno</h1>
 </header>
-
-<div class="w3-row-padding w3-light-grey w3-padding-64 w3-container">
-  <div class="w3-content">
-    <div class="w3-third w3-center">
-      <i class="fa fa-user-secret  w3-padding-64 w3-text-grey w3-margin-right"></i>
-    </div>
-
-    <div class="w3-twothird">
-      <h1>Bug Bounty Disclosures:</h1>
-      <h5 class="w3-padding-10"><a href="https://bugcrowd.com/disclosures/c3213329-654e-4b51-93ff-086c70215610/leaked-valid-credentials-for-the-edrn-focus-biomarker-database-bmdb">Leaked Valid Credentials for The EDRN Focus Biomarker Database (BMDB) on a NASA subdomain</a>
-      <h5 class="w3-padding-10"><a href="https://bugcrowd.com/disclosures/33bcaa1d-d273-4587-94b8-b3f7d99284a5/leaked-valid-credentials-on-nasa-subdomain">Accessing Mars 2020 Genetic Inventory collection on a NASA subdomain</a></h5>
-      <h5 class="w3-padding-10"><a href="https://bugcrowd.com/disclosures/df290ac2-4b50-431e-911c-b6b376d99408/indicators-of-compromise-hacked-accounts-and-defacement">Indicators Of compromise - Hacked Accounts and Defacement on a NASA subdomain</a></h5>
-      <h5 class="w3-padding-10"><a href="https://hackerone.com/reports/1804174">Improper Access Control on Media Wiki allows an attacker to restart installation on DoD asset</a></h5>
-      <h5 class="w3-padding-10"><a href="./cncs.pdf">Time-Based SQL Injection on Portuguese National Cyber Security Centre (CNCS) asset</a></h5>
-      <h5 class="w3-padding-10"><a href="https://hackerone.com/reports/1463638"> RXSS on https://equifax.gr8people.com on Password Reset page in the username parameter</a></h5>
-      <h5 class="w3-padding-10"><a href="./edp.pdf">SQL Injection on EDP subdomain</a></h5>
-      <h5 class="w3-padding-10"><a href="https://hackerone.com/reports/1272095">System Error Reveals SQL Information in DoD subdomain</a></h5>
-      <h5 class="w3-padding-10"><a href="./MoD_1.pdf">Local File Inclusion in multiple subdomains of the Ministry of Defense of Portugal</a></h5>
-      <h5 class="w3-padding-10"><a href="https://hackerone.com/reports/429966">Padding Oracle ms10-070 in the a DoD website </a></h5>
-      <h5 class="w3-padding-10"><a href="https://hackerone.com/reports/423118">Unencrypted __VIEWSTATE parameter in a DoD website</a></h5>
-      <h5 class="w3-padding-10"><a href="https://hackerone.com/reports/473798">Cross Site Request Forgery in auth in https://auth.ratelimited.me/</a></h5>
-      <h5 class="w3-padding-10"><a href="https://hackerone.com/reports/382321">POST XSS in https://www.khanacademy.org.tr/ via page_search_query parameter</a></h5>
-      <h5 class="w3-padding-10"><a href="https://hackerone.com/reports/761158">SharePoint exposed web services in mtn group subdomain</a></h5>
-      <h5 class="w3-padding-10"><a href="https://hackerone.com/reports/761617">Information Disclosure FrontPage Configuration Information /_vti_inf.html in https://www.mtn.co.za/</a></h5>
-      <h5 class="w3-padding-10"><a href="https://hackerone.com/reports/767066">Information Disclosure Microsoft IIS Server service.cnf in a mtn website</a></h5>
-   </div>
+<main id="main" class="inner-main">
+<div class="page-head">
+  <div class="wrap">
+    <h1>Resources</h1>
+    <p class="lead">Bug bounty disclosures, exploits, CVEs, OSINT write-ups, presentations, open-source projects and press mentions.</p>
+    <nav class="counts" aria-label="Sections"><a class="count" href="#bug-bounty-disclosures"><b>16</b><span>Bug Bounty Disclosures</span></a><a class="count" href="#exploits"><b>18</b><span>Exploits</span></a><a class="count" href="#cves"><b>26</b><span>CVEs</span></a><a class="count" href="#osint"><b>21</b><span>OSINT</span></a><a class="count" href="#darknet"><b>2</b><span>Darknet</span></a><a class="count" href="#openbugbounty"><b>5</b><span>Openbugbounty</span></a><a class="count" href="#hack-the-box"><b>2</b><span>Hack the box</span></a><a class="count" href="#tryhackme"><b>4</b><span>Tryhackme</span></a><a class="count" href="#presentation"><b>16</b><span>Presentation</span></a><a class="count" href="#open-source-projects"><b>6</b><span>Open-Source Projects</span></a><a class="count" href="#mentions-references"><b>15</b><span>Mentions/References</span></a></nav>
+    <div class="toolbar"><label class="search"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#6b6e75" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><span class="skip">Search this page</span><input id="q" type="search" placeholder="Search 131 entries" autocomplete="off"></label></div>
   </div>
 </div>
+<div class="wrap">
+<section class="section" id="bug-bounty-disclosures">
+  <div class="section-head"><h2>Bug Bounty Disclosures</h2><span class="badge">16</span></div>
+  <ul class="list">
+    <li data-item><a class="t" href="https://bugcrowd.com/disclosures/c3213329-654e-4b51-93ff-086c70215610/leaked-valid-credentials-for-the-edrn-focus-biomarker-database-bmdb">Leaked Valid Credentials for The EDRN Focus Biomarker Database (BMDB) on a NASA subdomain</a></li>
+    <li data-item><a class="t" href="https://bugcrowd.com/disclosures/33bcaa1d-d273-4587-94b8-b3f7d99284a5/leaked-valid-credentials-on-nasa-subdomain">Accessing Mars 2020 Genetic Inventory collection on a NASA subdomain</a></li>
+    <li data-item><a class="t" href="https://bugcrowd.com/disclosures/df290ac2-4b50-431e-911c-b6b376d99408/indicators-of-compromise-hacked-accounts-and-defacement">Indicators Of compromise - Hacked Accounts and Defacement on a NASA subdomain</a></li>
+    <li data-item><a class="t" href="https://hackerone.com/reports/1804174">Improper Access Control on Media Wiki allows an attacker to restart installation on DoD asset</a></li>
+    <li data-item><a class="t" href="./cncs.pdf">Time-Based SQL Injection on Portuguese National Cyber Security Centre (CNCS) asset</a></li>
+    <li data-item><a class="t" href="https://hackerone.com/reports/1463638">RXSS on https://equifax.gr8people.com on Password Reset page in the username parameter</a></li>
+    <li data-item><a class="t" href="./edp.pdf">SQL Injection on EDP subdomain</a></li>
+    <li data-item><a class="t" href="https://hackerone.com/reports/1272095">System Error Reveals SQL Information in DoD subdomain</a></li>
+    <li data-item><a class="t" href="./MoD_1.pdf">Local File Inclusion in multiple subdomains of the Ministry of Defense of Portugal</a></li>
+    <li data-item><a class="t" href="https://hackerone.com/reports/429966">Padding Oracle ms10-070 in a DoD website</a></li>
+    <li data-item><a class="t" href="https://hackerone.com/reports/423118">Unencrypted __VIEWSTATE parameter in a DoD website</a></li>
+    <li data-item><a class="t" href="https://hackerone.com/reports/473798">Cross Site Request Forgery in auth in https://auth.ratelimited.me/</a></li>
+    <li data-item><a class="t" href="https://hackerone.com/reports/382321">POST XSS in https://www.khanacademy.org.tr/ via page_search_query parameter</a></li>
+    <li data-item><a class="t" href="https://hackerone.com/reports/761158">SharePoint exposed web services in mtn group subdomain</a></li>
+    <li data-item><a class="t" href="https://hackerone.com/reports/761617">Information Disclosure FrontPage Configuration Information /_vti_inf.html in https://www.mtn.co.za/</a></li>
+    <li data-item><a class="t" href="https://hackerone.com/reports/767066">Information Disclosure Microsoft IIS Server service.cnf in a mtn website</a></li>
+  </ul>
+</section>
+<section class="section" id="exploits">
+  <div class="section-head"><h2>Exploits</h2><span class="badge">18</span></div>
+  <ul class="list">
+    <li data-item><a class="t" href="https://www.wordfence.com/threat-intel/vulnerabilities/id/cdd563b7-a1b9-4d99-9a6e-c8acf9dda619">Membership Plugin – Restrict Content &lt;= 3.2.18 - Authenticated (Administrator+) Stored Cross-Site Scripting via Invoice Settings</a></li>
+    <li data-item><a class="t" href="./airc_exploit.txt">AIRC MyNET exploits for multiple versions</a></li>
+    <li data-item><a class="t" href="https://www.wordfence.com/threat-intel/vulnerabilities/id/ff1f81e8-64ed-4330-9c76-1a8d2e2d307d">Welcart e-Commerce &lt;= 2.11.22 - Authenticated (Editor+) Stored Cross-Site Scripting via order_mail</a></li>
+    <li data-item><a class="t" href="https://www.wordfence.com/threat-intel/vulnerabilities/wordpress-plugins/the-events-calendar/the-events-calendar-6152-missing-authorization-to-unauthenticated-password-protected-information-disclosure">The Events Calendar &lt;= 6.15.2 - Missing Authorization to Unauthenticated Password-Protected Information Disclosure</a></li>
+    <li data-item><a class="t" href="https://www.wordfence.com/threat-intel/vulnerabilities/id/829facc1-443d-481f-b23f-7a93938dd866">Welcart e-Commerce &lt;= 2.11.20 - Authenticated (Editor+) Stored Cross-Site Scripting</a></li>
+    <li data-item><a class="t" href="https://www.wordfence.com/threat-intel/vulnerabilities/wordpress-plugins/eventprime-event-calendar-management/eventprime-4043-missing-authorization-to-unauthenticated-private-or-password-protected-events-disclosure">EventPrime &lt;= 4.0.4.3 - Missing Authorization to Unauthenticated Private or Password-Protected Events Disclosure</a></li>
+    <li data-item><a class="t" href="./id4Portais.txt">id4Portais &lt;= V.2022.837.002a - HTML Injection</a></li>
+    <li data-item><a class="t" href="https://wpscan.com/vulnerability/fa4eea26-0611-4fa8-a947-f78ddf46a56a/">EventON (Free &lt; 2.2.7, Premium &lt; 4.5.5) - Admin+ Stored Cross-Site Scripting</a></li>
+    <li data-item><a class="t" href="https://wpscan.com/vulnerability/e366881c-d21e-4063-a945-95e6b080a373">EventPrime &lt; 3.3.6 - Unauthenticated Event Access</a></li>
+    <li data-item><a class="t" href="https://wpscan.com/vulnerability/97f1d403-ae96-4c90-8d47-9822f4d68033">EventON &lt;- 2.2 - Authenticated (Admin+) Stored HTML Injection</a></li>
+    <li data-item><a class="t" href="https://wpscan.com/vulnerability/9c271619-f478-45c3-91d9-be0f55ee06a2">EventPrime &lt; 3.2.0 - Reflected XSS</a></li>
+    <li data-item><a class="t" href="https://wpscan.com/vulnerability/47a5fbfd-f47c-4356-8567-b29dadb48423">EventPrime &lt; 3.2.0 - Reflected HTML Injection on keyword parameter</a></li>
+    <li data-item><a class="t" href="https://wpscan.com/vulnerability/4086b62c-c527-4721-af63-7f2687c98648">EventON &lt; 2.2 - Admin+ Stored XSS</a></li>
+    <li data-item><a class="t" href="https://wpscan.com/vulnerability/e9ef793c-e5a3-4c55-beee-56b0909f7a0d">EventON &lt; 2.1.2 - Unauthenticated Event Access</a></li>
+    <li data-item><a class="t" href="https://wpscan.com/vulnerability/72d80887-0270-4987-9739-95b1a178c1fd">EventON &lt; 2.1.2 - Unauthenticated Posts Export via IDOR</a></li>
+    <li data-item><a class="t" href="https://wpscan.com/vulnerability/8273357e-f9e1-44bc-8082-8faab838eda7">Elementor &lt;= 3.5.5 - Iframe Injection</a></li>
+    <li data-item><a class="t" href="https://www.exploit-db.com/exploits/50674">Nyron 1.0 - SQLi (Unauthenticated)</a></li>
+    <li data-item><a class="t" href="https://www.exploit-db.com/exploits/50665">Archeevo 5.0 - Local File Inclusion</a></li>
+  </ul>
+</section>
+<section class="section" id="cves">
+  <div class="section-head"><h2>CVEs</h2><span class="badge">26</span></div>
+  <ul class="grid">
+    <li data-item><a class="t" href="https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-1304">CVE-2026-1304</a></li>
+    <li data-item><a class="t" href="https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2025-10651">CVE-2025-10651</a></li>
+    <li data-item><a class="t" href="https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2025-9808">CVE-2025-9808</a></li>
+    <li data-item><a class="t" href="https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2025-9367">CVE-2025-9367</a></li>
+    <li data-item><a class="t" href="https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2025-52309">CVE-2025-52309</a></li>
+    <li data-item><a class="t" href="https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2025-52310">CVE-2025-52310</a></li>
+    <li data-item><a class="t" href="https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2025-52311">CVE-2025-52311</a></li>
+    <li data-item><a class="t" href="https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2024-8369">CVE-2024-8369</a></li>
+    <li data-item><a class="t" href="https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2024-40317">CVE-2024-40317</a></li>
+    <li data-item><a class="t" href="https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2024-39037">CVE-2024-39037</a></li>
+    <li data-item><a class="t" href="https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2024-37669">CVE-2024-37669</a></li>
+    <li data-item><a class="t" href="https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2024-35322">CVE-2024-35322</a></li>
+    <li data-item><a class="t" href="https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2024-25814">CVE-2024-25814</a></li>
+    <li data-item><a class="t" href="https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2024-25812">CVE-2024-25812</a></li>
+    <li data-item><a class="t" href="https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2023-40819">CVE-2023-40819</a></li>
+    <li data-item><a class="t" href="https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2023-6447">CVE-2023-6447</a></li>
+    <li data-item><a class="t" href="https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2023-6046">CVE-2023-6046</a></li>
+    <li data-item><a class="t" href="https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2023-6005">CVE-2023-6005</a></li>
+    <li data-item><a class="t" href="https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2023-5238">CVE-2023-5238</a></li>
+    <li data-item><a class="t" href="https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2023-4388">CVE-2023-4388</a></li>
+    <li data-item><a class="t" href="https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2023-4250">CVE-2023-4250</a></li>
+    <li data-item><a class="t" href="https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2023-2796">CVE-2023-2796</a></li>
+    <li data-item><a class="t" href="https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2023-3219">CVE-2023-3219</a></li>
+    <li data-item><a class="t" href="https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2022-4953">CVE-2022-4953</a></li>
+    <li data-item><a class="t" href="https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2022-23865">CVE-2022-23865</a></li>
+    <li data-item><a class="t" href="https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2022-23377">CVE-2022-23377</a></li>
+  </ul>
+</section>
+<section class="section" id="osint">
+  <div class="section-head"><h2>OSINT</h2><span class="badge">21</span></div>
+  <ul class="list">
+    <li data-item><a class="t" href="./Phonetic Intelligence.pdf">Phonetic Intelligence (PHOINT): A New Lens for OSINT and Beyond</a></li>
+    <li data-item><a class="t" href="./PHNT2.html">¿PHOINT? vs chatgpt = PHOINT Framework</a></li>
+    <li data-item><a class="t" href="./PHNT.html">¿PHOINT? to solve OSINT Challenge</a></li>
+    <li data-item><a class="t" href="./GEOINTH1.html">Geolocating Past HackerOne Live Hacking Event</a></li>
+    <li data-item><a class="t" href="https://pathonproject.com/zb/?d70ec5a3e4a0fc55#T+ZYCVb83Tzy/v/NWqwNNUbyjINIFadI5H+mTaLRWM4=">[0x53414D58] The Meet Challenge - OSINT Challenge</a></li>
+    <li data-item><a class="t" href="./OSINTDOJO.html">OSINT Dojo Student Badge quiz - 02 Instaquiz by SECTOR035</a></li>
+    <li data-item><a class="t" href="./OSINTDOJO2.html">OSINT Dojo Ronin Badge Quiz - 03 FacebookFind by SECTOR035</a></li>
+    <li data-item><a class="t" href="https://www.youtube.com/watch?v=HL4w0TnzxBQ">OSINT Dojo Student Badge - Reverse Search Whois for email</a></li>
+    <li data-item><a class="t" href="https://www.youtube.com/watch?v=umrZ_hNo_sY">OSINT Dojo Ronin Badge - Reverse Image Search technique</a></li>
+    <li data-item><a class="t" href="./OSINTDOJO3.html">OSINT Dojo Samurai Badge - OSINTDojo Sakura TryHackMe Room</a></li>
+    <li data-item><a class="t" href="https://www.youtube.com/watch?v=mlJZumtdpKol">OSINT Dojo Samurai Badge - Google Dorking/Hacking</a></li>
+    <li data-item><a class="t" href="./OSINTDOJO4.html">OSINT Dojo Daimyo Badge - Basic stuff to check on Tracelabs missing people capture the flag</a></li>
+    <li data-item><a class="t" href="./OSINTDOJO5.html">OSINT Dojo - OSINT challenge week 09/06/2021 - cryptowallet</a></li>
+    <li data-item><a class="t" href="./OSINTDOJO7.html">OSINT Dojo - OSINT challenge week 09/20/2021 - Reverse Image Search</a></li>
+    <li data-item><a class="t" href="./OSINTDOJO8.html">OSINT Dojo - OSINT challenge week 01/31/2021 - Ransomware</a></li>
+    <li data-item><a class="t" href="./OSINTDOJO9.html">OSINT Dojo Shogun Badge - OSINT Tricks</a></li>
+    <li data-item><a class="t" href="./OSINTDOJO10.html">OSINT Dojo - OSINT challenge week 02/22/2022 - korean airport</a></li>
+    <li data-item><a class="t" href="./OSINTDOJO11.html">OSINT Dojo - OSINT Dojo - OSINT challenge week 05/02/2021 - Defacement</a></li>
+    <li data-item><a class="t" href="./ocr.html">Using Facebook OCR to find stolen cars</a></li>
+    <li data-item><a class="t" href="./crypto.html">OSINT Dojo - OSINT challenge week 06/06/2022 - Crypto Heist</a></li>
+    <li data-item><a class="t" href="./MikroTik.html">OSINT Dojo - OSINT challenge week 07/18/2022 - MikroTik Cryptojacking</a></li>
+  </ul>
+</section>
+<section class="section" id="darknet">
+  <div class="section-head"><h2>Darknet</h2><span class="badge">2</span></div>
+  <ul class="list">
+    <li data-item><a class="t" href="./darknet.html">Difference between Darknet, Deep Web and Clearnet</a></li>
+    <li data-item><a class="t" href="./OSINTDOJO6.html">OSINT Dojo - OSINT challenge week 10/18/2021 - Darknet Favicon Search</a></li>
+  </ul>
+</section>
+<section class="section" id="openbugbounty">
+  <div class="section-head"><h2>Openbugbounty</h2><span class="badge">5</span></div>
+  <ul class="list">
+    <li data-item><a class="t" href="https://www.openbugbounty.org/blog/miguelsantareno/cross-site-script-angular-payloads/">Cross Site Script angular payloads</a></li>
+    <li data-item><a class="t" href="https://www.openbugbounty.org/blog/miguelsantareno/google-dorks-to-find-open-redirects/">Google Dorks to find open redirects</a></li>
+    <li data-item><a class="t" href="https://www.openbugbounty.org/blog/miguelsantareno/list-off-basic-cross-site-script-playloads/">List of basic cross-site scripting payloads</a></li>
+    <li data-item><a class="t" href="https://www.openbugbounty.org/blog/miguelsantareno/payloads-for-all-type-off-web-attacks/">Payloads for all type off web attacks</a></li>
+    <li data-item><a class="t" href="https://www.openbugbounty.org/blog/miguelsantareno/wordpress-basic-auditing/">WordPress basic auditing</a></li>
+  </ul>
+</section>
+<section class="section" id="hack-the-box">
+  <div class="section-head"><h2>Hack the box</h2><span class="badge">2</span></div>
+  <ul class="list">
+    <li data-item><a class="t" href="https://www.youtube.com/watch?v=Cezf1y0pIt4&amp;t=3s">HackTheBox - shocker</a></li>
+    <li data-item><a class="t" href="https://www.youtube.com/watch?v=s2Az2jHE4vY">HacktheBox - Mirai</a></li>
+  </ul>
+</section>
+<section class="section" id="tryhackme">
+  <div class="section-head"><h2>Tryhackme</h2><span class="badge">4</span></div>
+  <ul class="list">
+    <li data-item><a class="t" href="https://www.youtube.com/watch?v=mqI_aLorkHY">tryhackme - inclusion</a></li>
+    <li data-item><a class="t" href="https://www.youtube.com/watch?v=RlcAg6jVCbM">tryhackme - sudo vulns bypass CVE-2019-14287</a></li>
+    <li data-item><a class="t" href="https://www.youtube.com/watch?v=fRwKgwlVKCs">tryhackme - heartbleed CVE-2014-0160</a></li>
+    <li data-item><a class="t" href="https://www.youtube.com/watch?v=N3bQskMsTB0">tryhackme - blue (EternalBlue) CVE-2017-0143</a></li>
+  </ul>
+</section>
+<section class="section" id="presentation">
+  <div class="section-head"><h2>Presentation</h2><span class="badge">16</span></div>
+  <ul class="list">
+    <li data-item><a class="t" href="./0days.pdf">RootedCON Portugal 2026 - Hunting Zero-days on WordPress plugins and making profit</a></li>
+    <li data-item><a class="t" href="./0days.pdf">OWASP Leiria Meetup - Hunting Zero-days on WordPress plugins and making profit</a></li>
+    <li data-item><a class="t" href="./Workshop.pdf">Istec Porto - Workshop - Cibersegurança e a sua criticidade nas empresas e cidadãos - presentation</a></li>
+    <li data-item><a class="t" href="https://www.itsecurity.pt/news/its-conference/pwc-se-quero-capitalizar-em-bug-bounty-nao-convem-que-a-minha-prova-de-conceito-esteja-publica-com-video">PwC: “Se quero capitalizar em bug bounty, não convém que a minha prova de conceito esteja pública”</a></li>
+    <li data-item><a class="t" href="https://www.youtube.com/watch?v=LuIUNpRlQnM">IT Security Conference 2025 | Technical Tracks | Miguel Santareno | PwC</a></li>
+    <li data-item><a class="t" href="https://wordpress.tv/2024/05/21/hunting-zero-days-on-wordpress-plugins-and-making-profit/">WordCamp Porto 2024 - Hunting 0days on wordpress plugins and making profit - Video presentation</a></li>
+    <li data-item><a class="t" href="./0days.pdf">WordCamp Porto 2024 - Hunting Zero-days on WordPress plugins and making profit</a></li>
+    <li data-item><a class="t" href="https://www.youtube.com/watch?v=fJPEydmas4E">C-Days Açores 2023 | Mais Confiança - video</a></li>
+    <li data-item><a class="t" href="./0x53414D58TheMeetChallenge.pdf">[0x53414D58] The Meet Challenge - OSINT Challenge Walkthrough</a></li>
+    <li data-item><a class="t" href="./cybersecurity_seminario.pdf">AIRC - Segurança contra ataques de ransomware - Seminário Cibersegurança</a></li>
+    <li data-item><a class="t" href="./0days.pdf">Porto WordPress Meetup - Hunting Zero-days on WordPress plugins and making profit</a></li>
+    <li data-item><a class="t" href="./pentest.pdf">Hackers for charity presentation - Penetration Testing</a></li>
+    <li data-item><a class="t" href="./OMP.pdf">DevPT - OSINT for missing people pdf</a></li>
+    <li data-item><a class="t" href="https://www.youtube.com/watch?v=0vupRbo3Hi4">DevPT - OSINT for missing people video</a></li>
+    <li data-item><a class="t" href="./CDAYS-OSINTFORMISSINGPEOPLE-MIGUELSANTARENO.pdf">C-days 2023 | 9ª edição | Porto - OSINT for missing people pdf</a></li>
+    <li data-item><a class="t" href="https://www.youtube.com/watch?v=NwAtJSBRVaA">C-days 2023 | 9ª edição | Porto - OSINT for missing people video</a></li>
+  </ul>
+</section>
+<section class="section" id="open-source-projects">
+  <div class="section-head"><h2>Open-Source Projects</h2><span class="badge">6</span></div>
+  <ul class="list">
+    <li data-item><a class="t" href="https://github.com/apurvsinghgautam/dark-web-osint-tools">Github OSINT Tools for the Dark Web.</a></li>
+    <li data-item><a class="t" href="https://github.com/fastfire/deepdarkCTI">Github Collection of Cyber Threat Intelligence sources from the deep and dark web.</a></li>
+    <li data-item><a class="t" href="https://github.com/curated-intel/Attribution-to-IP">Github A collection of methods to learn who the owner of an IP address is.</a></li>
+    <li data-item><a class="t" href="https://github.com/XSSPayloads/XSS">Github XSS Payload in collaboration with</a><a class="chip" href="https://www.linkedin.com/in/danielrteixeira">Daniel Teixeira</a></li>
+    <li data-item><a class="t" href="https://github.com/miguelsantareno/MS-Simple-Payloads">Github MS-Simple-Payloads</a></li>
+    <li data-item><a class="t" href="https://www.exploit-db.com/google-hacking-database?author=9699">Google Hacking Database</a></li>
+  </ul>
+</section>
+<section class="section" id="mentions-references">
+  <div class="section-head"><h2>Mentions/References</h2><span class="badge">15</span></div>
+  <ul class="list">
+    <li data-item><a class="t" href="https://www.pwc.pt/pt/sala-imprensa/artigos-opiniao/2026/osint-importancia-ciberseguranca-organizacoes.html">OSINT: o que é e qual a sua importância para a cibersegurança</a></li>
+    <li data-item><a class="t" href="https://www.pwc.pt/pt/temas-actuais/infostealers-maas-nova-economia-cibercrime.html">Infostealers e o Modelo MaaS: A nova economia do Cibercrime</a></li>
+    <li data-item><a class="t" href="https://medium.com/@techmindxperts/what-is-open-redirection-vulnerability-ea3cbff24fc2">What is Open Redirection Vulnerability</a></li>
+    <li data-item><a class="t" href="https://slides.com/simpson/0xoposec-feb24">8th anniversary of the ØxＯＰＯＳɆＣ community</a></li>
+    <li data-item><a class="t" href="https://followmoneyfightslavery.org/darkwebathon/">Anti-Human Trafficking Intelligence Initiative mentioned me in the blog post - &quot;Congratulations to the 2022 Darkwebathon Sprint Winners!&quot;</a></li>
+    <li data-item><a class="t" href="https://www.maltego.com/blog/data-is-beautiful-and-the-darkwebathon-2022-have-showed-us-how/">Maltego mentioned me in the blog post - &quot;Data is beautiful and Darkwebathon 2022 has showed us how&quot;</a></li>
+    <li data-item><a class="t" href="https://seguranca-informatica.pt/a-taste-of-the-latest-release-of-qakbot/#.YRb_n4hKiUl">Segurança Informatica mentioned me in the blog post &quot;A taste of the latest release of QakBot&quot;</a></li>
+    <li data-item><a class="t" href="https://seguranca-informatica.pt/the-new-maxtrilha-trojan-is-being-disseminated-and-targeting-several-banks/#.YUe1wLhKiUm">Segurança Informatica mentioned me in the blog post &quot;The new maxtrilha trojan is being disseminated and targeting several banks&quot;</a></li>
+    <li data-item><a class="t" href="https://securityaffairs.co/wordpress/117558/cyber-crime/qakbot-latest-release.html">Security Affairs mentioned me in the blog post &quot;A taste of the latest release of QakBot</a></li>
+    <li data-item><a class="t" href="https://securityaffairs.co/wordpress/122134/malware/maxtrilha-banking-trojan.html">Security Affairs mentioned me in the blog post &quot;The new maxtrilha trojan is being disseminated and targeting several banks&quot;</a></li>
+    <li data-item><a class="t" href="https://www.linkedin.com/posts/hardsecure_hoje-celebramos-com-o-miguel-santareno-activity-6672100159683395584-eZYf">Hardsecure post about me reaching top 50 on intigriti</a></li>
+    <li data-item><a class="t" href="https://www.hybrid-analysis.com/sample/91f6fc2ae99e090dad56e53c7bf258dd4f43df79ac02a11f2620c31f045fc87f?environmentId=120">Trojan.Generic fixxing.exe © Hybrid Analysis</a></li>
+    <li data-item><a class="t" href="https://www.hybrid-analysis.com/sample/3269da8f048f4cfc2b851b00172ae4dad837f7ee2c78bb5f338a99abdad13e64?environmentId=100">Trojan.Generic © Hybrid Analysis</a></li>
+    <li data-item><a class="t" href="https://github.com/nullsc/Hacking-List">Hacking-List</a></li>
+    <li data-item><a class="t" href="https://researchportal.port.ac.uk/portal/files/22581966/Priscilla_Boadi_Phd_Thesis_A_systematic_approach_to_a_quantitative_vulnerability_assessment_for_BYOD_system_variables.pdf">A Systematic Approach to a Quantitative Vulnerability Assessment for BYOD System Variables through the Discovering of Threats</a></li>
+  </ul>
+</section>
+<p class="empty">No entries match your search.</p>
 
-<div class="w3-row-padding w3-light-white w3-padding-64 w3-container">
-  <div class="w3-content">
-    <div class="w3-third w3-center">
-      <i class="fa fa-user-secret  w3-padding-64 w3-text-grey w3-margin-right"></i>
-    </div>
-
-    <div class="w3-twothird">
-      <h1>Exploits:</h1>
-      <h5 class="w3-padding-10"><a href="https://www.wordfence.com/threat-intel/vulnerabilities/id/cdd563b7-a1b9-4d99-9a6e-c8acf9dda619">Membership Plugin – Restrict Content <= 3.2.18 - Authenticated (Administrator+) Stored Cross-Site Scripting via Invoice Settings</a></h5>
-      <h5 class="w3-padding-10"><a href="./airc_exploit.txt">AIRC MyNET exploits for multiple versions</a></h5>
-       <h5 class="w3-padding-10"><a href="https://www.wordfence.com/threat-intel/vulnerabilities/id/ff1f81e8-64ed-4330-9c76-1a8d2e2d307d">Welcart e-Commerce <= 2.11.22 - Authenticated (Editor+) Stored Cross-Site Scripting via order_mail</a></h5>
-       <h5 class="w3-padding-10"><a href="https://www.wordfence.com/threat-intel/vulnerabilities/wordpress-plugins/the-events-calendar/the-events-calendar-6152-missing-authorization-to-unauthenticated-password-protected-information-disclosure">The Events Calendar <= 6.15.2 - Missing Authorization to Unauthenticated Password-Protected Information Disclosure</a></h5>
-      <h5 class="w3-padding-10"><a href="https://www.wordfence.com/threat-intel/vulnerabilities/id/829facc1-443d-481f-b23f-7a93938dd866">Welcart e-Commerce <= 2.11.20 - Authenticated (Editor+) Stored Cross-Site Scripting</a></h5>
-      <h5 class="w3-padding-10"><a href="https://www.wordfence.com/threat-intel/vulnerabilities/wordpress-plugins/eventprime-event-calendar-management/eventprime-4043-missing-authorization-to-unauthenticated-private-or-password-protected-events-disclosure">EventPrime <= 4.0.4.3 - Missing Authorization to Unauthenticated Private or Password-Protected Events Disclosure</a></h5>
-      <h5 class="w3-padding-10"><a href="./id4Portais.txt">id4Portais <= V.2022.837.002a - HTML Injection</a></h5>
-      <h5 class="w3-padding-10"><a href="https://wpscan.com/vulnerability/fa4eea26-0611-4fa8-a947-f78ddf46a56a/">EventON (Free < 2.2.7, Premium < 4.5.5) - Admin+ Stored Cross-Site Scripting</a></h5>
-      <h5 class="w3-padding-10"><a href="https://wpscan.com/vulnerability/e366881c-d21e-4063-a945-95e6b080a373">EventPrime < 3.3.6 - Unauthenticated Event Access</a></h5>
-      <h5 class="w3-padding-10"><a href="https://wpscan.com/vulnerability/97f1d403-ae96-4c90-8d47-9822f4d68033">EventON <- 2.2 - Authenticated (Admin+) Stored HTML Injection</a></h5>
-      <h5 class="w3-padding-10"><a href="https://wpscan.com/vulnerability/9c271619-f478-45c3-91d9-be0f55ee06a2">EventPrime < 3.2.0 - Reflected XSS</a></h5>
-      <h5 class="w3-padding-10"><a href="https://wpscan.com/vulnerability/47a5fbfd-f47c-4356-8567-b29dadb48423">EventPrime < 3.2.0 - Reflected HTML Injection on keyword parameter</a></h5>
-      <h5 class="w3-padding-10"><a href="https://wpscan.com/vulnerability/4086b62c-c527-4721-af63-7f2687c98648">EventON < 2.2 - Admin+ Stored XSS</a></h5>
-      <h5 class="w3-padding-10"><a href="https://wpscan.com/vulnerability/e9ef793c-e5a3-4c55-beee-56b0909f7a0d">EventON < 2.1.2 - Unauthenticated Event Access</a></h5>
-      <h5 class="w3-padding-10"><a href="https://wpscan.com/vulnerability/72d80887-0270-4987-9739-95b1a178c1fd">EventON < 2.1.2 - Unauthenticated Posts Export via IDOR</a></h5>
-      <h5 class="w3-padding-10"><a href="https://wpscan.com/vulnerability/8273357e-f9e1-44bc-8082-8faab838eda7">Elementor <=  3.5.5 - Iframe Injection</a></h5>
-      <h5 class="w3-padding-10"><a href="https://www.exploit-db.com/exploits/50674">Nyron 1.0 - SQLi (Unauthenticated)</a></h5>
-      <h5 class="w3-padding-10"><a href="https://www.exploit-db.com/exploits/50665">Archeevo 5.0 - Local File Inclusion</a></h5>
-   </div>
-  </div>
 </div>
-
-
-<div class="w3-row-padding w3-light-grey w3-padding-64 w3-container">
-  <div class="w3-content">
-    <div class="w3-third w3-center">
-      <i class="fa fa-user-secret  w3-padding-64 w3-text-grey w3-margin-right"></i>
-    </div>
-
-    <div class="w3-twothird">
-      <h1>CVEs:</h1>
-      <h5 class="w3-padding-10"><a href="https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-1304">CVE-2026-1304</a></h5>
-      <h5 class="w3-padding-10"><a href="https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2025-10651">CVE-2025-10651</a></h5>
-      <h5 class="w3-padding-10"><a href="https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2025-9808">CVE-2025-9808</a></h5>
-      <h5 class="w3-padding-10"><a href="https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2025-9367">CVE-2025-9367</a></h5>
-      <h5 class="w3-padding-10"><a href="https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2025-52309">CVE-2025-52309</a></h5>
-      <h5 class="w3-padding-10"><a href="https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2025-52310">CVE-2025-52310</a></h5>
-      <h5 class="w3-padding-10"><a href="https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2025-52311">CVE-2025-52311</a></h5>
-      <h5 class="w3-padding-10"><a href="https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2024-8369">CVE-2024-8369</a></h5>
-      <h5 class="w3-padding-10"><a href="https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2024-40317">CVE-2024-40317</a></h5>
-      <h5 class="w3-padding-10"><a href="https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2024-39037">CVE-2024-39037</a></h5>
-      <h5 class="w3-padding-10"><a href="https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2024-37669">CVE-2024-37669</a></h5>
-      <h5 class="w3-padding-10"><a href="https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2024-35322">CVE-2024-35322</a></h5>
-      <h5 class="w3-padding-10"><a href="https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2024-25814">CVE-2024-25814</a></h5>
-      <h5 class="w3-padding-10"><a href="https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2024-25812">CVE-2024-25812</a></h5>
-      <h5 class="w3-padding-10"><a href="https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2023-40819">CVE-2023-40819</a></h5>
-      <h5 class="w3-padding-10"><a href="https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2023-6447">CVE-2023-6447</a></h5>
-      <h5 class="w3-padding-10"><a href="https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2023-6046">CVE-2023-6046</a></h5>
-      <h5 class="w3-padding-10"><a href="https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2023-6005">CVE-2023-6005</a></h5>
-      <h5 class="w3-padding-10"><a href="https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2023-5238">CVE-2023-5238</a></h5>
-      <h5 class="w3-padding-10"><a href="https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2023-4388">CVE-2023-4388</a></h5>
-      <h5 class="w3-padding-10"><a href="https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2023-4250">CVE-2023-4250</a></h5>
-      <h5 class="w3-padding-10"><a href="https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2023-2796">CVE-2023-2796</a></h5>
-      <h5 class="w3-padding-10"><a href="https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2023-3219">CVE-2023-3219</a></h5>
-      <h5 class="w3-padding-10"><a href="https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2022-4953">CVE-2022-4953</a></h5>
-      <h5 class="w3-padding-10"><a href="https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2022-23865">CVE-2022-23865</a></h5>
-      <h5 class="w3-padding-10"><a href="https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2022-23377">CVE-2022-23377</a></h5>
-   </div>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <span>&copy; Miguel Santareno</span>
+    <span class="social"><a href="https://twitter.com/MiguelSantareno">X / Twitter</a><a href="https://www.linkedin.com/in/miguelsantareno/">LinkedIn</a></span>
   </div>
-</div>
-
-<div class="w3-row-padding w3-light-white w3-padding-64 w3-container">
-  <div class="w3-content">
-    <div class="w3-third w3-center">
-      <i class="fa fa-user-secret  w3-padding-64 w3-text-grey w3-margin-right"></i>
-    </div>
-
-    <div class="w3-twothird">
-          <h1>OSINT:</h1>
-       <h5 class="w3-padding-10"><a href="./Phonetic Intelligence.pdf">Phonetic Intelligence (PHOINT): A New Lens for OSINT and Beyond</a></h5>
-      <h5 class="w3-padding-10"><a href="./PHNT2.html">¿PHOINT? vs chatgpt = PHOINT Framework</a></h5>
-      <h5 class="w3-padding-10"><a href="./PHNT.html">¿PHOINT? to solve OSINT Challenge</a></h5>
-      <h5 class="w3-padding-10"><a href="./GEOINTH1.html">Geolocating Past Hackerone Live Hacking Event</a></h5>
-      <h5 class="w3-padding-10"><a href="https://pathonproject.com/zb/?d70ec5a3e4a0fc55#T+ZYCVb83Tzy/v/NWqwNNUbyjINIFadI5H+mTaLRWM4=">[0x53414D58] The Meet Challenge - OSINT Challenge</a></h5>
-      <h5 class="w3-padding-10"><a href="./OSINTDOJO.html">OSINT Dojo Student Badge quiz - 02 Instaquiz by SECTOR035 </a></h5>
-      <h5 class="w3-padding-10"><a href="./OSINTDOJO2.html ">OSINT Dojo Ronin Badge Quiz - 03 FacebookFind by SECTOR035</a></h5>
-      <h5 class="w3-padding-10"><a href="https://www.youtube.com/watch?v=HL4w0TnzxBQ">OSINT Dojo Student Badge - Reverse Search Whois for email</a></h5>
-      <h5 class="w3-padding-10"><a href="https://www.youtube.com/watch?v=umrZ_hNo_sY">OSINT Dojo Ronin Badge - Reverse Image Search technique</a></h5>
-      <h5 class="w3-padding-10"><a href="./OSINTDOJO3.html">OSINT Dojo Samurai Badge - OSINTDojo Sakura TryHackMe Room </a></h5>
-      <h5 class="w3-padding-10"><a href="https://www.youtube.com/watch?v=mlJZumtdpKol">OSINT Dojo Samurai Badge - Google Dorking/Hacking</a></h5>
-      <h5 class="w3-padding-10"><a href="./OSINTDOJO4.html ">OSINT Dojo Daimyo Badge - Basic stuff to check on Tracelabs missing people capture the flag</a></h5>
-      <h5 class="w3-padding-10"><a href="./OSINTDOJO5.html">OSINT Dojo - OSINT challenge week 09/06/2021 - cryptowallet</a></h5>
-      <h5 class="w3-padding-10"><a href="./OSINTDOJO7.html">OSINT Dojo - OSINT challenge week 09/20/2021 - Reverse Image Search</a></h5>
-      <h5 class="w3-padding-10"><a href="./OSINTDOJO8.html">OSINT Dojo - OSINT challenge week 01/31/2021 - Ransomware</a></h5>
-      <h5 class="w3-padding-10"><a href="./OSINTDOJO9.html">OSINT Dojo Shogun Badge - OSINT Tricks</a></h5>
-      <h5 class="w3-padding-10"><a href="./OSINTDOJO10.html">OSINT Dojo - OSINT challenge week 02/22/2022 - korean airport</a></h5>
-      <h5 class="w3-padding-10"><a href="./OSINTDOJO11.html">OSINT Dojo - OSINT Dojo - OSINT challenge week 05/02/2021 - Defacement</a></h5>
-      <h5 class="w3-padding-10"><a href="./ocr.html">Using Facebook OCR to find stolen cars</a></h5>
-      <h5 class="w3-padding-10"><a href="./crypto.html">OSINT Dojo - OSINT challenge week 06/06/2022 - Crypto Heist</a></h5>
-      <h5 class="w3-padding-10"><a href="./MikroTik.html">OSINT Dojo - OSINT challenge week 07/18/2022 - MikroTik Cryptojacking </a></h5>
-   </div>
-  </div>
-</div>
-
-  <div class="w3-row-padding w3-light-grey w3-padding-64 w3-container">
-  <div class="w3-content">
-    <div class="w3-third w3-center">
-      <i class="fa fa-user-secret  w3-padding-64 w3-text-grey w3-margin-right"></i>
-    </div>
-      <h1>Darknet:</h1>
-      <h5 class="w3-padding-10"><a href="./darknet.html">Difference between Darknet, Deep Web and Clearnet</a></h5>
-    <h5 class="w3-padding-10"><a href="./OSINTDOJO6.html">OSINT Dojo - OSINT challenge week 10/18/2021 - Darknet Favicon Search</a></h5>
- </div>
-  </div>
-</div>
-
-<div class="w3-row-padding w3-light-white w3-padding-64 w3-container">
-  <div class="w3-content">
-    <div class="w3-third w3-center">
-      <i class="fa fa-user-secret  w3-padding-64 w3-text-grey w3-margin-right"></i>
-    </div>
-
-      <h1>Openbugbounty:</h1>
-      <h5 class="w3-padding-10"><a href="https://www.openbugbounty.org/blog/miguelsantareno/cross-site-script-angular-payloads/">Cross Site Script angular payloads</a></h5>
-      <h5 class="w3-padding-10"><a href="https://www.openbugbounty.org/blog/miguelsantareno/google-dorks-to-find-open-redirects/">Google Dorks to find open redirects</a></h5>
-      <h5 class="w3-padding-10"><a href="https://www.openbugbounty.org/blog/miguelsantareno/list-off-basic-cross-site-script-playloads/">List off basic Cross site script playloads</a></h5>
-      <h5 class="w3-padding-10"><a href="https://www.openbugbounty.org/blog/miguelsantareno/payloads-for-all-type-off-web-attacks/">Payloads for all type off web attacks</a></h5>
-      <h5 class="w3-padding-10"><a href="https://www.openbugbounty.org/blog/miguelsantareno/wordpress-basic-auditing/">WordPress basic auditing</a></h5>
- </div>
-  </div>
-</div>
-
-<div class="w3-row-padding w3-light-grey w3-padding-64 w3-container">
-  <div class="w3-content">
-    <div class="w3-third w3-center">
-      <i class="fa fa-user-secret  w3-padding-64 w3-text-grey w3-margin-right"></i>
-    </div>
-      <h1>Hack the box:</h1>
-      <h5 class="w3-padding-10"><a href="https://www.youtube.com/watch?v=Cezf1y0pIt4&t=3s">HackTheBox - shocker</a></h5>
-      <h5 class="w3-padding-10"><a href="https://www.youtube.com/watch?v=s2Az2jHE4vY">HacktheBox - Mirai</a></h5>
- </div>
-  </div>
-</div>
-
-<div class="w3-row-padding w3-light-white w3-padding-64 w3-container">
-  <div class="w3-content">
-    <div class="w3-third w3-center">
-      <i class="fa fa-user-secret  w3-padding-64 w3-text-grey w3-margin-right"></i>
-    </div>
-
-      <h1>Tryhackme:</h1>
-      <h5 class="w3-padding-10"><a href="https://www.youtube.com/watch?v=mqI_aLorkHY">tryhackme - inclusion</a></h5>
-      <h5 class="w3-padding-10"><a href="https://www.youtube.com/watch?v=RlcAg6jVCbM">tryhackme - sudo vulns bypass CVE-2019-14287</a></h5>
-      <h5 class="w3-padding-10"><a href="https://www.youtube.com/watch?v=fRwKgwlVKCs">tryhackme - heartbleed CVE-2014-0160</a></h5>
-      <h5 class="w3-padding-10"><a href="https://www.youtube.com/watch?v=N3bQskMsTB0">tryhackme - blue (EternalBlue) CVE-2017-0143</a></h5>
-       </div>
-  </div>
-</div>
-
-<div class="w3-row-padding w3-light-grey w3-padding-64 w3-container">
-  <div class="w3-content">
-    <div class="w3-third w3-center">
-      <i class="fa fa-user-secret  w3-padding-64 w3-text-grey w3-margin-right"></i>
-    </div>
-    <div class="w3-twothird">
-      <h1>Presentation:</h1>
-       <h5 class="w3-padding-10"><a href="./0days.pdf">RootedCON Portugal 2026 - Hunting Zero-days on WordPress plugins and making profit</a></h5>
-      <h5 class="w3-padding-10"><a href="./0days.pdf">OWASP Leiria Meetup - Hunting Zero-days on WordPress plugins and making profit</a></h5>
-      <h5 class="w3-padding-10"><a href="./Workshop.pdf">Istec Porto - Workshop - Cibersegurança e a sua criticidade nas empresas e cidadãos - presentation</a></h5>
-      <h5 class="w3-padding-10"><a href="https://www.itsecurity.pt/news/its-conference/pwc-se-quero-capitalizar-em-bug-bounty-nao-convem-que-a-minha-prova-de-conceito-esteja-publica-com-video">PwC: “Se quero capitalizar em bug bounty, não convém que a minha prova de conceito esteja pública”</a></h5>
-      <h5 class="w3-padding-10"><a href="https://www.youtube.com/watch?v=LuIUNpRlQnM">IT Security Conference 2025 | Technical Tracks | Miguel Santareno | PwC</a></h5>
-      <h5 class="w3-padding-10"><a href="https://wordpress.tv/2024/05/21/hunting-zero-days-on-wordpress-plugins-and-making-profit/">WordCamp Porto 2024 - Hunting 0days on wordpress plugins and making profit - Video presentation</a></h5>
-      <h5 class="w3-padding-10"><a href="./0days.pdf">WordCamp Porto 2024 - Hunting Zero-days on WordPress plugins and making profit</a></h5>
-      <h5 class="w3-padding-10"><a href="https://www.youtube.com/watch?v=fJPEydmas4E">C-Days Açores 2023 | Mais Confiança - video</a></h5>
-      <h5 class="w3-padding-10"><a href="./0x53414D58TheMeetChallenge.pdf">[0x53414D58] The Meet Challenge - OSINT Challenge Walkthough</a></h5>
-      <h5 class="w3-padding-10"><a href="./cybersecurity_seminario.pdf">AIRC - Segurança contra ataques de ransomware - Seminário Cibersegurança</a></h5>
-      <h5 class="w3-padding-10"><a href="./0days.pdf">Porto WordPress Meetup - Hunting Zero-days on WordPress plugins and making profit</a></h5>
-      <h5 class="w3-padding-10"><a href="./pentest.pdf">Hackers for charity presentation - Penetration Testing</a></h5>
-      <h5 class="w3-padding-10"><a href="./OMP.pdf">DevPT - OSINT for missing people pdf</a></h5>
-      <h5 class="w3-padding-10"><a href="https://www.youtube.com/watch?v=0vupRbo3Hi4">DevPT - OSINT for missing people video</a></h5>
-      <h5 class="w3-padding-10"><a href="./CDAYS-OSINTFORMISSINGPEOPLE-MIGUELSANTARENO.pdf">C-days 2023 | 9ª edição | Porto - OSINT for missing people pdf</a></h5>
-      <h5 class="w3-padding-10"><a href="https://www.youtube.com/watch?v=NwAtJSBRVaA">C-days 2023 | 9ª edição | Porto - OSINT for missing people video</a></h5>
-   </div>
-  </div>
-</div>
-      <div class="w3-row-padding w3-light-white w3-padding-64 w3-container">
-  <div class="w3-content">
-    <div class="w3-third w3-center">
-      <i class="fa fa-user-secret  w3-padding-64 w3-text-grey w3-margin-right"></i>
-    </div>
-
-      <div class="w3-twothird">
-      <h1>Open-Source Projects:</h1>
-      <h5 class="w3-padding-10"><a href="https://github.com/apurvsinghgautam/dark-web-osint-tools"> Github OSINT Tools for the Dark Web.</a></h5>
-      <h5 class="w3-padding-10"><a href="https://github.com/fastfire/deepdarkCTI"> Github Collection of Cyber Threat Intelligence sources from the deep and dark web.</a></h5>
-      <h5 class="w3-padding-10"><a href="https://github.com/curated-intel/Attribution-to-IP"> Github A collection of methods to learn who the owner of an IP address is.</a></h5>
-      <h5 class="w3-padding-10"><a href="https://github.com/XSSPayloads/XSS">Github XSS Payload in collaboration with </a><a href ="https://www.linkedin.com/in/danielrteixeira">Daniel Teixeira</a></h5>
-      <h5 class="w3-padding-10"><a href="https://github.com/miguelsantareno/MS-Simple-Payloads">Github MS-Simple-Payloads</a></h5>
-      <h5 class="w3-padding-10"><a href="https://www.exploit-db.com/google-hacking-database?author=9699">Google Hacking Database</a></h5>
-    </div>
-
-  </div>
-</div>
-
-  
-<div class="w3-row-padding w3-light-grey w3-padding-64 w3-container">
-  <div class="w3-content">
-    <div class="w3-third w3-center">
-      <i class="fa fa-user-secret  w3-padding-64 w3-text-grey w3-margin-right"></i>
-    </div>
-
-    <div class="w3-twothird">
-      <h1>Mentions/References:</h1>
-       <h5 class="w3-padding-10"><a href="https://www.pwc.pt/pt/sala-imprensa/artigos-opiniao/2026/osint-importancia-ciberseguranca-organizacoes.html">OSINT: o que é e qual a sua importância para a cibersegurança</a></h5>
-       <h5 class="w3-padding-10"><a href="https://www.pwc.pt/pt/temas-actuais/infostealers-maas-nova-economia-cibercrime.html">Infostealers e o Modelo MaaS: A nova economia do Cibercrime</a></h5>
-       <h5 class="w3-padding-10"><a href="https://medium.com/@techmindxperts/what-is-open-redirection-vulnerability-ea3cbff24fc2">What is Open Redirection Vulnerability</a></h5>
-       <h5 class="w3-padding-10"><a href="https://slides.com/simpson/0xoposec-feb24">8th anniversary of the ØxＯＰＯＳɆＣ community</a></h5>
-       <h5 class="w3-padding-10"><a href="https://followmoneyfightslavery.org/darkwebathon/">Anti-Human Trafficking Intelligence Initiative mentioned me in the blog post - "Congratulations to the 2022 Darkwebathon Sprint Winners!"</a></h5>
-       <h5 class="w3-padding-10"><a href="https://www.maltego.com/blog/data-is-beautiful-and-the-darkwebathon-2022-have-showed-us-how/">Maltego mentioned me in the blog post - "Data is beautiful and Darkwebathon 2022 has showed us how"</a></h5>
-       <h5 class="w3-padding-10"><a href="https://seguranca-informatica.pt/a-taste-of-the-latest-release-of-qakbot/#.YRb_n4hKiUl">Segurança Informatica mentioned me in the blog post "A taste of the latest release of QakBot"</a></h5>
-       <h5 class="w3-padding-10"><a href="https://seguranca-informatica.pt/the-new-maxtrilha-trojan-is-being-disseminated-and-targeting-several-banks/#.YUe1wLhKiUm">Segurança Informatica mentioned me in the blog post "The new maxtrilha trojan is being disseminated and targeting several banks"</a></h5>
-       <h5 class="w3-padding-10"><a href="https://securityaffairs.co/wordpress/117558/cyber-crime/qakbot-latest-release.html">Security Affairs mentioned me in the blog post "A taste of the latest release of QakBot</a></h5>
-       <h5 class="w3-padding-10"><a href="https://securityaffairs.co/wordpress/122134/malware/maxtrilha-banking-trojan.html">Security Affairs mentioned me in the blog post "The new maxtrilha trojan is being disseminated and targeting several banks"</a></h5>
-       <h5 class="w3-padding-10"><a href="https://www.linkedin.com/posts/hardsecure_hoje-celebramos-com-o-miguel-santareno-activity-6672100159683395584-eZYf">Hardsecure post about me reaching top 50 on intigriti</a></h5>
-       <h5 class="w3-padding-10"><a href="https://www.hybrid-analysis.com/sample/91f6fc2ae99e090dad56e53c7bf258dd4f43df79ac02a11f2620c31f045fc87f?environmentId=120"> Trojan.Generic fixxing.exe © Hybrid Analysis </a></h5>
-       <h5 class="w3-padding-10"><a href="https://www.hybrid-analysis.com/sample/3269da8f048f4cfc2b851b00172ae4dad837f7ee2c78bb5f338a99abdad13e64?environmentId=100"> Trojan.Generic © Hybrid Analysis </a></h5>
-       <h5 class="w3-padding-10"><a href="https://github.com/nullsc/Hacking-List">Hacking-List</a></h5>
-       <h5 class="w3-padding-10"><a href="https://researchportal.port.ac.uk/portal/files/22581966/Priscilla_Boadi_Phd_Thesis_A_systematic_approach_to_a_quantitative_vulnerability_assessment_for_BYOD_system_variables.pdf">A Systematic Approach to a Quantitative Vulnerability Assessment for BYOD System Variables through the Discovering of Threats</a></h5>
-
-    </div>
-  </div>
-</div>
-
-<!-- Footer -->
-<footer class="w3-container w3-padding-64 w3-center w3-opacity">  
-   <script src="https://tryhackme.com/badge/28767" width="500px"></script>
-  <div class="w3-xlarge w3-padding-32">
-    <a href="https://twitter.com/MiguelSantareno"><i class="fa fa-twitter w3-hover-opacity"></i></a>
-    <a href="https://www.linkedin.com/in/miguelsantareno/"><i class="fa fa-linkedin w3-hover-opacity"></i></a>
- </div>
 </footer>
-
-
-<script>
-// Used to toggle the menu on small screens when clicking on the menu button
-function myFunction() {
-  var x = document.getElementById("navDemo");
-  if (x.className.indexOf("w3-show") == -1) {
-    x.className += " w3-show";
-  } else { 
-    x.className = x.className.replace(" w3-show", "");
-  }
-}
-</script>
-
+<script src="./script.js"></script>
 </body>
 </html>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-

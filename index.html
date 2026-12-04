@@ -1,93 +1,113 @@
-
 <!DOCTYPE html>
 <html lang="en">
-<title>Miguel Santareno</title>
+<head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Lato">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Montserrat">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
-<style>
-body,h1,h2,h3,h4,h5,h6 {font-family: "Lato", sans-serif}
-.w3-bar,h1,button {font-family: "Montserrat", sans-serif}
-.fa-user-secret  {font-size:200px}
-</style>
+<title>Miguel Santareno — Cybersecurity, OSINT &amp; bug bounty</title>
+<meta name="description" content="Portuguese cybersecurity professional working on OSINT for missing persons, anti-trafficking intelligence and bug bounty.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="./style.css">
+</head>
 <body>
-
-<div class="w3-top w3-center">
-  <div class="w3-bar w3-light-grey w3-card  w3-large">
-    <a class="w3-bar-item w3-button w3-hide-medium w3-hide-large w3-right w3-padding-large w3-hover-white w3-large w3-red" href="javascript:void(0);" onclick="myFunction()" title="Toggle Navigation Menu"><i class="fa fa-bars"></i></a>
-   <a href="./index.html" class="w3-bar-item w3-button w3-hide-small w3-padding-large w3-hover-white">Home</a>
-    <a href="./acknowledgements.html" class="w3-bar-item w3-button w3-hide-small w3-padding-large w3-hover-white">Acknowledgements</a>
-    <a href="./livehackingevents.html" class="w3-bar-item w3-button w3-hide-small w3-padding-large w3-hover-white">Hacking Events</a>
-    <a href="./publicprofiles.html" class="w3-bar-item w3-button w3-hide-small w3-padding-large w3-hover-white">Public Profiles</a>
-    <a href="./background.html" class="w3-bar-item w3-button w3-hide-small w3-padding-large w3-hover-white">Background education</a>
-    <a href="./resources.html" class="w3-bar-item w3-button w3-hide-small w3-padding-large w3-hover-white">Resources</a>
-    <a href="./talks.html" class="w3-bar-item w3-button w3-hide-small w3-padding-large w3-hover-white">Talks</a>
-    <a href="./trainings.html" class="w3-bar-item w3-button w3-hide-small w3-padding-large w3-hover-white">Trainings</a>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="./index.html"><span class="mark" aria-hidden="true">MS</span>Miguel Santareno</a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>Menu</button>
+    <nav id="nav" class="nav" aria-label="Main">
+    <a href="./acknowledgements.html">Acknowledgements</a>
+    <a href="./livehackingevents.html">Hacking events</a>
+    <a href="./talks.html">Talks</a>
+    <a href="./trainings.html">Trainings</a>
+    <a href="./resources.html">Resources</a>
+    <a href="./background.html">Education</a>
+    <a href="./publicprofiles.html">Profiles</a>
+    </nav>
   </div>
-
-  <!-- Navbar on small screens -->
-  <div id="navDemo" class="w3-bar-block w3-white w3-hide w3-hide-large w3-hide-medium w3-large">
-    <a href="./index.html" class="w3-bar-item w3-button w3-padding-large">Home</a>
-    <a href="./acknowledgements.html" class="w3-bar-item w3-button w3-padding-large">Acknowledgements</a>
-    <a href="./livehackingevents.html" class="w3-bar-item w3-button w3-padding-large">Hacking Events</a>
-    <a href="./publicprofiles.html" class="w3-bar-item w3-button w3-padding-large">Public Profiles</a>
-    <a href="./background.html" class="w3-bar-item w3-button w3-padding-large">Background education</a>
-    <a href="./resources.html" class="w3-bar-item w3-button w3-padding-large">Resources</a>
-    <a href="./talks.html" class="w3-bar-item w3-button w3-padding-large">Talks</a>
-    <a href="./trainings.html" class="w3-bar-item w3-button w3-hide-small w3-padding-large w3-hover-white">Trainings</a>
-  </div>
-</div>
-<!-- Header -->
-<header class="w3-container w3-light-blue w3-center" style="padding:128px 16px">
-  <h1 class="w3-margin w3-jumbo">Miguel Santareno</h1>
 </header>
-
-<div class="w3-row-padding w3-light-grey w3-padding-64 w3-container">
-  <div class="w3-content">
-    <div class="w3-third w3-center">
-        <i class="fa fa-user-secret w3-padding-64 w3-text-grey w3-margin-right"></i>
-      </div>
-    <div class="w3-twothird">
-      <h1>Biography:</h1>
-     <p>Miguel Santareno is a Portuguese Cybersecurity professional with more than a decade of experience.</p>
-    <p>Over the past three years, he has focused his efforts on volunteering with non-profit organizations in the field of OSINT and Darknet, working on more than 70 missing persons cases provided by law enforcement.</p>
-    <p>Volunteers with other nonprofit organizations to dismantle the human trafficking, child exploitation, and child sexual abuse material (CSAM) market through investigative and reporting mechanisms.</p>
-    <p>He was the first person to receive the Shogun badge from the OSINT Dojo, as well as the winner of 2 of the 3 editions of the Anti-Human Trafficking Intelligence Darkwebathon and also winner of Tracelabs CTF.</p>
-    <p>He does bug bounty, where he has been recognized by more than 100 companies and is one of Portugal national team members on Hackerone AWC, align to this he also develops exploits for WordPress plugins.</p>
-    <p>Miguel proved phonetic intelligence theory is possible on his research "¿PHOINT? to solve OSINT Challenges"</p>
+<main id="main">
+<div class="wrap hero">
+  <div class="hero-text">
+    <span class="pill">Cybersecurity · OSINT · Bug bounty — Portugal</span>
+    <h1>Miguel Santareno</h1>
+    <p class="lead">Over a decade in cybersecurity. I use open-source and darknet intelligence to help find missing people and disrupt human trafficking and child exploitation, and I hunt bugs for more than 100 companies.</p>
+    <div class="actions">
+      <a class="btn btn-primary" href="https://www.linkedin.com/in/miguelsantareno/">Connect on LinkedIn</a>
+      <a class="btn btn-ghost" href="https://twitter.com/MiguelSantareno">Follow on X / Twitter</a>
     </div>
   </div>
+  <div class="stats" aria-label="Track record">
+    <div class="stats-head">Track record <small>Volunteer &amp; professional</small></div>
+    <div class="stat"><b class="hot">70+</b><span>missing-persons cases provided by law enforcement</span></div>
+    <div class="stat"><b class="hot">100+</b><span>companies that recognised my reports</span></div>
+    <div class="stat"><b>10+</b><span>years in cybersecurity</span></div>
+    <div class="stat"><b>2 of 3</b><span>editions won of the Anti-Human Trafficking Intelligence Darkwebathon</span></div>
+  </div>
 </div>
 
-<!-- Footer -->
-<footer class="w3-container w3-padding-64 w3-center w3-opacity">  
-   <script src="https://tryhackme.com/badge/28767" width="500px"></script>
-  <div class="w3-xlarge w3-padding-32">
-    <a href="https://twitter.com/MiguelSantareno"><i class="fa fa-twitter w3-hover-opacity"></i></a>
-    <a href="https://www.linkedin.com/in/miguelsantareno/"><i class="fa fa-linkedin w3-hover-opacity"></i></a>
- </div>
+<section class="band band-white">
+  <div class="wrap">
+    <h2>What I work on</h2>
+    <div class="cols">
+      <div class="feature"><svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#b3261e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+        <h3>OSINT for missing persons</h3>
+        <p>For the past three years I've volunteered with non-profit organisations in OSINT and darknet research, on missing-persons cases provided by law enforcement.</p></div>
+      <div class="feature"><svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#b3261e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7z"/></svg>
+        <h3>Fighting trafficking &amp; exploitation</h3>
+        <p>Investigation and reporting with non-profits to dismantle human trafficking, child exploitation and the child sexual abuse material (CSAM) market.</p></div>
+      <div class="feature"><svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#b3261e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 6l-6 6 6 6M16 6l6 6-6 6"/></svg>
+        <h3>Bug bounty &amp; exploits</h3>
+        <p>One of Portugal's national team members in the HackerOne Ambassador World Cup, and developer of exploits for WordPress plugins.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap split">
+    <div>
+      <h2>Highlights</h2>
+      <ul class="bullets">
+        <li><span>First person to receive the <strong>Shogun badge</strong> from the OSINT Dojo</span></li>
+        <li><span>Winner of <strong>2 of the 3 editions</strong> of the Anti-Human Trafficking Intelligence Darkwebathon</span></li>
+        <li><span>Winner of a <strong>Trace Labs</strong> CTF</span></li>
+      </ul>
+    </div>
+    <div class="paper">
+      <small>Research</small>
+      <h3>¿PHOINT? to solve OSINT challenges</h3>
+      <p>Research showing that phonetic intelligence theory can be applied to solve OSINT challenges.</p>
+      <div class="links">
+        <a href="./PHNT.html">Read the write-up &rarr;</a>
+        <a href="./Phonetic Intelligence.pdf">PHOINT paper (PDF) &rarr;</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band band-dark">
+  <div class="wrap">
+    <h2>Explore</h2>
+    <div class="tiles">
+      <a class="tile" href="./talks.html"><b>Talks &rarr;</b><span>Conferences, meetups and webinars</span></a>
+      <a class="tile" href="./trainings.html"><b>Trainings &rarr;</b><span>OSINT, darknet, OPSEC and recon</span></a>
+      <a class="tile" href="./livehackingevents.html"><b>Hacking events &rarr;</b><span>Live hacking events and OSINT CTFs</span></a>
+      <a class="tile" href="./acknowledgements.html"><b>Acknowledgements &rarr;</b><span>Letters, halls of fame and rankings</span></a>
+      <a class="tile" href="./resources.html"><b>Resources &rarr;</b><span>Disclosures, exploits, CVEs and write-ups</span></a>
+      <a class="tile" href="./background.html"><b>Education &rarr;</b><span>Studies and certifications</span></a>
+      <a class="tile" href="./publicprofiles.html"><b>Public profiles &rarr;</b><span>Platforms where my work lives</span></a>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <span>&copy; Miguel Santareno</span>
+    <span class="social"><a href="https://twitter.com/MiguelSantareno">X / Twitter</a><a href="https://www.linkedin.com/in/miguelsantareno/">LinkedIn</a></span>
+  </div>
 </footer>
-
-<script>
-// Used to toggle the menu on small screens when clicking on the menu button
-function myFunction() {
-  var x = document.getElementById("navDemo");
-  if (x.className.indexOf("w3-show") == -1) {
-    x.className += " w3-show";
-  } else { 
-    x.className = x.className.replace(" w3-show", "");
-  }
-}
-</script>
-
+<script src="./script.js"></script>
 </body>
 </html>
-
-
-
-
-
-
