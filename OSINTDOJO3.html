@@ -1,129 +1,111 @@
-<p>OSINTDojo Sakura - TryHackMe Room </p>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OSINTDojo Sakura - TryHackMe Room — Miguel Santareno</title>
+<meta name="description" content="Write-up by Miguel Santareno: OSINTDojo Sakura - TryHackMe Room">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="./index.html"><span class="mark" aria-hidden="true">MS</span>Miguel Santareno</a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>Menu</button>
+    <nav id="nav" class="nav" aria-label="Main">
+    <a href="./acknowledgements.html">Acknowledgements</a>
+    <a href="./livehackingevents.html">Hacking events</a>
+    <a href="./talks.html">Talks</a>
+    <a href="./trainings.html">Trainings</a>
+    <a href="./resources.html" aria-current="page">Resources</a>
+    <a href="./background.html">Education</a>
+    <a href="./publicprofiles.html">Profiles</a>
+    </nav>
+  </div>
+</header>
+<main id="main" class="inner-main">
+<div class="page-head">
+  <div class="wrap article-wrap">
+    <a class="back" href="./resources.html">&larr; Resources</a>
+    <h1>OSINTDojo Sakura - TryHackMe Room</h1>
+  </div>
+</div>
+<article class="wrap article-wrap prose">
 
-<p>I decided for my samurai badge to write about sakura and the steps that i have took to resolve the challenge from OSINT Dojo.</p>
-
-<h1>Task 1 - INTRODUCTION</h1>
-
-<p><u>Are you ready to begin?</u></p>
-<p><b>anwser: Let's Go!</b></p>
-
-<h1>Task 2 - TIP-OFF</h1>
-
-<p><u>What username does the attacker go by?</u></p>
-
-<p>In this task i open the following url https://raw.githubusercontent.com/OsintDojo/OsintDojo.github.io/d846483eb41dd4fdb6d00ac84ecdb4a66be6a191/TryHackMe/Sakura/sakurapwnedletter.svg</p>
-
-<p>and observe that source code view-source:https://raw.githubusercontent.com/OsintDojo/OsintDojo.github.io/d846483eb41dd4fdb6d00ac84ecdb4a66be6a191/TryHackMe/Sakura/sakurapwnedletter.svg and i have found the following path containing the username of hacker "inkscape:export-filename="/home/SakuraSnowAngelAiko/Desktop/pwnedletter.png"</p>
-
-<p><b>anwser: SakuraSnowAngelAiko</b></p>
-
-
-<h1>Task 3 - RECONNAISSANCE</h1>
-
-<p><u>What is the full email address used by the attacker?</u></p>
-
-<p>Using the username found previusly SakuraSnowAngelAiko i run a username correlation using https://whatsmyname.app/ and i found the hacker github profile.</p>
-
-<p>Then i open the following github https://github.com/SakuraSnowAngelAiko and open the repository of PGP https://github.com/sakurasnowangelaiko/PGP</p>
-
-<p>Then i imported the PGP key into mail velop and has able to see the hacker's email.</p>
-
+<p>I decided for my samurai badge to write about sakura and the steps that I have taken to resolve the challenge from OSINT Dojo.</p>
+<h2>Task 1 - INTRODUCTION</h2>
+<p>Are you ready to begin?</p>
+<p><b>answer: Let's Go!</b></p>
+<h2>Task 2 - TIP-OFF</h2>
+<p>What username does the attacker go by?</p>
+<p>In this task I open the following url <a href="https://raw.githubusercontent.com/OsintDojo/OsintDojo.github.io/d846483eb41dd4fdb6d00ac84ecdb4a66be6a191/TryHackMe/Sakura/sakurapwnedletter.svg">https://raw.githubusercontent.com/OsintDojo/OsintDojo.github.io/d846483eb41dd4fdb6d00ac84ecdb4a66be6a191/TryHackMe/Sakura/sakurapwnedletter.svg</a></p>
+<p>and observe that source code view-source:<a href="https://raw.githubusercontent.com/OsintDojo/OsintDojo.github.io/d846483eb41dd4fdb6d00ac84ecdb4a66be6a191/TryHackMe/Sakura/sakurapwnedletter.svg">https://raw.githubusercontent.com/OsintDojo/OsintDojo.github.io/d846483eb41dd4fdb6d00ac84ecdb4a66be6a191/TryHackMe/Sakura/sakurapwnedletter.svg</a> and I have found the following path containing the username of hacker "inkscape:export-filename="/home/SakuraSnowAngelAiko/Desktop/pwnedletter.png"</p>
+<p><b>answer: SakuraSnowAngelAiko</b></p>
+<h2>Task 3 - RECONNAISSANCE</h2>
+<p>What is the full email address used by the attacker?</p>
+<p>Using the username found previously SakuraSnowAngelAiko I run a username correlation using <a href="https://whatsmyname.app/">https://whatsmyname.app/</a> and I found the hacker github profile.</p>
+<p>Then I open the following github <a href="https://github.com/SakuraSnowAngelAiko">https://github.com/SakuraSnowAngelAiko</a> and open the repository of PGP <a href="https://github.com/sakurasnowangelaiko/PGP">https://github.com/sakurasnowangelaiko/PGP</a></p>
+<p>Then I imported the PGP key into mail velop and was able to see the hacker's email.</p>
 <p><b>answer: SakuraSnowAngel83@protonmail.com</b></p>
-
-<p><u>What is the attacker's full real name?</u></p>
-
-<p>Also using the username found priviusly i was able to locate from google a linkedin profile of the hacker https://www.linkedin.com/in/sakurasnowangelaiko/?originalSubdomain=jp and has able to have is full name.</p>
-
+<p>What is the attacker's full real name?</p>
+<p>Also using the username found previously I was able to locate from google a linkedin profile of the hacker <a href="https://www.linkedin.com/in/sakurasnowangelaiko/?originalSubdomain=jp">https://www.linkedin.com/in/sakurasnowangelaiko/?originalSubdomain=jp</a> and was able to get her full name.</p>
 <p><b>answer: Aiko Abe</b></p>
-
-
-<h1>Task 4 - UNVEIL</h1>
-
-<p><u>What cryptocurrency does the attacker own a cryptocurrency wallet for?</u></p>
-
-<p>I look into the github that we have found privisly and i found a repository named ETH that means Ethereum </p>
-
+<h2>Task 4 - UNVEIL</h2>
+<p>What cryptocurrency does the attacker own a cryptocurrency wallet for?</p>
+<p>I look into the github that we have found previously and I found a repository named ETH that means Ethereum </p>
 <p><b>answer: Ethereum</b></p>
-
-
-
-<p><u>What is the attacker's cryptocurrency wallet address?</u></p>
-
-<p>In the same github that we have found previusly in the same repository ETH i have saw the history of the files and i notice the wallet address:</p>
-
-<p>https://github.com/sakurasnowangelaiko/ETH/commit/5d83f7bb37c2048bb5b9eb29bb95ec1603c40135#diff-ed62f5e8bb5f88d470bd6a8aa3cf3c18ad1be17b29153b4896f45e7e57cfb5da</p>
-
+<p>What is the attacker's cryptocurrency wallet address?</p>
+<p>In the same github that we have found previously in the same repository ETH I saw the history of the files and I notice the wallet address:</p>
+<p><a href="https://github.com/sakurasnowangelaiko/ETH/commit/5d83f7bb37c2048bb5b9eb29bb95ec1603c40135#diff-ed62f5e8bb5f88d470bd6a8aa3cf3c18ad1be17b29153b4896f45e7e57cfb5da">https://github.com/sakurasnowangelaiko/ETH/commit/5d83f7bb37c2048bb5b9eb29bb95ec1603c40135#diff-ed62f5e8bb5f88d470bd6a8aa3cf3c18ad1be17b29153b4896f45e7e57cfb5da</a></p>
 <p><b>answer: 0xa102397dbeeBeFD8cD2F73A89122fCdB53abB6ef</b></p>
-
-<p><u>What mining pool did the attacker receive payments from on January 23, 2021 UTC?</u></p>
-
-<p>Using the same url above mentioned https://github.com/sakurasnowangelaiko/ETH/commit/5d83f7bb37c2048bb5b9eb29bb95ec1603c40135#diff-ed62f5e8bb5f88d470bd6a8aa3cf3c18ad1be17b29153b4896f45e7e57cfb5da</p>
-
-<p>we can see the minning pool that the hacker used.</p>
-
-
+<p>What mining pool did the attacker receive payments from on January 23, 2021 UTC?</p>
+<p>Using the same url above mentioned <a href="https://github.com/sakurasnowangelaiko/ETH/commit/5d83f7bb37c2048bb5b9eb29bb95ec1603c40135#diff-ed62f5e8bb5f88d470bd6a8aa3cf3c18ad1be17b29153b4896f45e7e57cfb5da">https://github.com/sakurasnowangelaiko/ETH/commit/5d83f7bb37c2048bb5b9eb29bb95ec1603c40135#diff-ed62f5e8bb5f88d470bd6a8aa3cf3c18ad1be17b29153b4896f45e7e57cfb5da</a></p>
+<p>we can see the mining pool that the hacker used.</p>
 <p><b>answer: Ethermine</b></p>
-
-<p><u>What other cryptocurrency did the attacker exchange with using their cryptocurrency wallet?</u></p>
-
-<p>In this section i purely guess it since im not really experience in crypto OSINT and i ended up searching some crypto in google and i have found the currency.</p>
-
+<p>What other cryptocurrency did the attacker exchange with using their cryptocurrency wallet?</p>
+<p>In this section I purely guess it since I'm not really experience in crypto OSINT and I ended up searching some crypto in google and I have found the currency.</p>
 <p><b>answer: Tether </b></p>
-
-
-
-<h1>Task 5 - TAUNT</h1>
-
-<p><u>What is the attacker's current Twitter handle?</u></p>
-
-<p>In this section we are given an image containing a username @AikoAbe3 so decided to search in twitter for that username and i came across her profile https://twitter.com/SakuraLoverAiko</p>
-
+<h2>Task 5 - TAUNT</h2>
+<p>What is the attacker's current Twitter handle?</p>
+<p>In this section we are given an image containing a username @AikoAbe3 so decided to search in twitter for that username and I came across her profile <a href="https://twitter.com/SakuraLoverAiko">https://twitter.com/SakuraLoverAiko</a></p>
 <p><b>answer: SakuraLoverAiko</b></p>
-
-
-<p><u>What is the URL for the location where the attacker saved their WiFi  SSIDs and passwords?</u></p>
-
-<p>In this section i use the hint tab because i didnt want it to go to dark net so i open the url that has on the int https://ibb.co/1rHfgVb i saw another url for an .onion website.</p>
-
-<p>The location of the saved Wifi SSIDs and pasword is http://depastedihrn3jtw.onion/show.php?md5=0a5c6e136a98a60b8a21643ce8c15a74 based on the image and also the md5 result that is mentioned on the website.</p>
-
-<p><b>answer: http://depastedihrn3jtw.onion/show.php?md5=0a5c6e136a98a60b8a21643ce8c15a74</b></p>
-
-<p><u>What is the BSSID for the attacker's Home WiFi?</u></p>
-
-<p>From the information collected in the question above http://depastedihrn3jtw.onion/show.php?md5=0a5c6e136a98a60b8a21643ce8c15a74 we can see an SSID named DK1F-G that is the hacker home Wifi.</p>
-
+<p>What is the URL for the location where the attacker saved their WiFi  SSIDs and passwords?</p>
+<p>In this section I use the hint tab because I didn't want it to go to dark net so I open the url that has on the hint <a href="https://ibb.co/1rHfgVb">https://ibb.co/1rHfgVb</a> I saw another url for an .onion website.</p>
+<p>The location of the saved Wifi SSIDs and password is <a href="http://depastedihrn3jtw.onion/show.php?md5=0a5c6e136a98a60b8a21643ce8c15a74">http://depastedihrn3jtw.onion/show.php?md5=0a5c6e136a98a60b8a21643ce8c15a74</a> based on the image and also the md5 result that is mentioned on the website.</p>
+<p><b>answer: <a href="http://depastedihrn3jtw.onion/show.php?md5=0a5c6e136a98a60b8a21643ce8c15a74">http://depastedihrn3jtw.onion/show.php?md5=0a5c6e136a98a60b8a21643ce8c15a74</a></b></p>
+<p>What is the BSSID for the attacker's Home WiFi?</p>
+<p>From the information collected in the question above <a href="http://depastedihrn3jtw.onion/show.php?md5=0a5c6e136a98a60b8a21643ce8c15a74">http://depastedihrn3jtw.onion/show.php?md5=0a5c6e136a98a60b8a21643ce8c15a74</a> we can see an SSID named DK1F-G that is the hacker home Wifi.</p>
 <p>I took that information DK1F-G and use wigle to find their mac address.</p>
-
 <p><b>answer: 84:af:ec:34:fc:f8</b></p>
-
-
-<h1>Task 6 - HOMEBOUND</h1>
-
-<p><u>What airport is closest to the location the attacker shared a photo from prior to getting on their flight?</u></p>
-
-<p>From the twitter that i have found i found this picture https://twitter.com/SakuraLoverAiko/status/1353471045148110848 and i reverse image search the buildings around and look for the nearest airport .</p>
-
+<h2>Task 6 - HOMEBOUND</h2>
+<p>What airport is closest to the location the attacker shared a photo from prior to getting on their flight?</p>
+<p>From the twitter that I have found I found this picture <a href="https://twitter.com/SakuraLoverAiko/status/1353471045148110848">https://twitter.com/SakuraLoverAiko/status/1353471045148110848</a> and I reverse image search the buildings around and look for the nearest airport .</p>
 <p><b>answer: DCA</b></p>
-
-
-<p><u>What airport did the attacker have their last layover in?</u></p>
-
-<p>From the twitter the attacker said that this picture has her last layover https://twitter.com/SakuraLoverAiko/status/1353717763097899010/photo/1 so i decided to rum a reverse image search and look for the aiport.
+<p>What airport did the attacker have their last layover in?</p>
+<p>From the twitter the attacker said that this picture has her last layover <a href="https://twitter.com/SakuraLoverAiko/status/1353717763097899010/photo/1">https://twitter.com/SakuraLoverAiko/status/1353717763097899010/photo/1</a> so I decided to run a reverse image search and look for the airport.
 </p>
-
 <p><b>answer: HND</b></p>
-
-
-<p><u>What lake can be seen in the map shared by the attacker as they were on their final flight home?</u></p>
-
-<p>From the twitter we have a picture of a lake in this post https://twitter.com/SakuraLoverAiko/status/1353733617487241217/photo/1 and i reverse image search a look into google for a lake near this location and i have found it.
+<p>What lake can be seen in the map shared by the attacker as they were on their final flight home?</p>
+<p>From the twitter we have a picture of a lake in this post <a href="https://twitter.com/SakuraLoverAiko/status/1353733617487241217/photo/1">https://twitter.com/SakuraLoverAiko/status/1353733617487241217/photo/1</a> and I reverse image search and look into google for a lake near this location and I have found it.
 </p>
-
 <p><b>answer: Lake Inawashiro</b></p>
-
-<p><u>What city does the attacker likely consider "home"?</u></p>
-
-<p>This has funny i found this anwser in the url from the attackers SSIDs and passwords here it says City Free Wifi.</p>
-
+<p>What city does the attacker likely consider "home"?</p>
+<p>This was funny I found this answer in the url from the attackers SSIDs and passwords here it says City Free Wifi.</p>
 <p><b>answer: Hirosaki</b></p>
+
+</article>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <span>&copy; Miguel Santareno</span>
+    <span class="social"><a href="https://twitter.com/MiguelSantareno">X / Twitter</a><a href="https://www.linkedin.com/in/miguelsantareno/">LinkedIn</a></span>
+  </div>
+</footer>
+<script src="./script.js"></script>
+</body>
+</html>
